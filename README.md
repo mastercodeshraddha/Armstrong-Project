@@ -33,5 +33,4 @@ Input: 153
 
 Output: 153 is an Armstrong Number.
 
-## Author
-Your Name
+
